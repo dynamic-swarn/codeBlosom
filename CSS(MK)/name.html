@@ -1,0 +1,52 @@
+<div class="contact">
+    <div class="left">
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter Your Email" name="">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" name="">
+            <label for="comments">Comments:</label>
+            <textarea id="comments" placeholder="Coments here........"></textarea>
+        </form>
+    </div>
+        <div class="right">
+            <img src="../image/cat.png" >
+        </div>
+</div>
+    
+
+<style>
+    .contact{
+        display: flex;
+    }
+    .left, .right{
+        width: 50%;
+    }
+    .right{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    label{
+        padding: 20px 0px;
+        color: orangered;
+        font-size: 30px;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        font-size: 15px;
+        padding: 10px;
+        border: salmon;
+        box-shadow: 0px 0px;
+    }
+    input{
+        font-size:30px ;
+        padding: 20px 10px;
+    }
+    textarea{
+        font-size: 30px;
+        padding: 20px 10px;
+    }
+
+</style>

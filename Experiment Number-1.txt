@@ -1,0 +1,78 @@
+Experiment Number-1
+================================================================================================================================================
+->A protocol is a set of rule and regulation that governs exchange information between devices.
+->There are 2types of protocol used in network
+Such as
+1.Routing protocol
+2.Routed protocol
+
+(1)Routing Protocol
+====================
+Those protocols used by router is known as Routing protocol
+For examples: RIP(Routing Information protocol).
+
+(2)Routed Protocols
+====================
+Those protocols used by end device such as PC, Laptop, IP Phone, Server, Printer.
+Ex.IP(Inteernet Protocol).
+
+Project Implement or Scenario
+================================
+->An educational Institute has 2 campus in city.
+->The campus are +2Campus and +3Campus.
+->Our aim is to interconnect both Campus.
+
+
+
+
+
+
+
+
+
+
+
+
+
+IP Implement
+================ 
+->We are connecting Two campus  with a Main(Backbone)
+1.The backbone router or main router is directly connected to branch router .
+2.In every branch we are using one router, 1switch and 2PC.
+
+IP Assign
+===========
+->In core router or main router there are two WAN interface(+2Campus,+3Campus).
+->There are two types of interface (DTE/DCE)
+Note: Who provide bandwidth is known as DCE.
+	 Who recieve bandwidth is known as DCE.
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,22 @@
+<div id="main"></div>
+<style>
+    .heading{
+        color: blue;
+    }
+    .hade{
+        color: purple;
+    }
+</style>
+<script>
+    let main = document.getElementById("main");
+
+    let newHeading = heading("Happy BirthDay!");
+    main.appendChild(newHeading);
+
+    function heading(str="Tume kichhi lekhina",className = "hade"){
+        let obj = document.createElement("h1");
+        obj.classList.add(className);
+        obj.innerHTML = str;
+        return obj;
+    }
+</script>

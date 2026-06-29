@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="red"></div>
+    <div class="circle">HELLO</div>
+    <div class="purple"></div>
+</body>
+</html>
+<style>
+    .red{
+        height: 100px;
+        width: 700px;
+        background: red;
+        transform: rotate(-45deg) translate(-200px);
+    }
+    .circle{
+        background: lightpink;
+        color: white;
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: translate3d(650px,150px,0px);
+    
+        animation: moveCircle 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes moveCircle{
+        20%{
+            transform: translate3d(650px,-150px,0);
+        }
+        40%{
+            transform: translate3d(200px,400px,0);
+        }
+        75%{
+             transform: translate3d(650px,150px,0);
+        }
+        95%{
+             transform: translate3d(200px,400px,0);
+        }
+    }
+     .purple{
+        height: 100px;
+        width: 1200px;
+        background: purple;
+        transform: rotate(-45deg) translate3d(300px,600px,0px);
+    }
+</style>

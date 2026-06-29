@@ -1,0 +1,22 @@
+<body onload="changeImg()">
+    <img id="img1" src="img/bengal.jpeg">
+</body>
+<style>
+    img {
+        width: 100%;
+        height: 700px;
+        border: 2px solid #000;
+    }
+</style>
+<script>
+    var arr = new Array("img/bengal.jpeg", "img/hacker.png", "img/china.jpeg");
+   var i = 0;
+   function changeImg(){
+    document.getElementById("img1").src = arr[i];
+    i++;
+    if(i == arr.length){
+        i = 0;
+    }
+    setTimeout(changeImg, 1000);
+   }
+</script>

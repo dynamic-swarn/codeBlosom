@@ -1,0 +1,56 @@
+<script>
+    let mobile = {
+        id: 1,
+        name: "Samsung Galaxy 25+",
+        price: 120000,
+        quantity: 12,
+        description: "This is a very good mobile !",
+        rating: 4,
+        image: "img/fridge.jpg"
+    }
+    let Tv = {
+        id: 1,
+        name: "Samsung 65 inch 4k",
+        price: 160000,
+        quantity: 10,
+        description: "This is a very good mobile !",
+        rating: 5,
+        image: "img/fridge.jpg"
+    }
+    let products = [mobile, Tv];
+    console.log(products);
+    document.write("<div class='container'>")
+    for (product of products) {
+        let card = `<div class="card">
+                        <div class="name"><img src="${product.image}" width="300"></div>
+                        <div class="id">${product.id}</div>
+                        <div class="name">${product.name}</div>
+                        <div class="name">${product.price}</div>
+                        <div class="name">${product.quantity}</div>
+                        <div class="name">${product.description}</div>
+                        <div class="name">${product.rating}</div>
+                        </div>
+            `;
+        document.write(card)
+    }
+    document.write("</div>")
+</script>
+
+<style>
+    .container {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .card {
+        background: pink;
+        /* display: flex; */
+        gap: 10px;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        font-size: 32px;
+        width: 300px;
+    }
+</style>

@@ -1,0 +1,4 @@
+=> String Template are special type of string which are capable of storing
+ new line or breaks unlike string formats.
+ Mutable -> This can be changed.
+ Immutable ->This can't be changed.

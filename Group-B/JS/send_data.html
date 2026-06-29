@@ -1,0 +1,11 @@
+<button onclick="send()">Send Data</button>
+
+<script>
+	let firstName = "Raju";
+	// design a funtion send() which will print send() is calling !
+	function send(){
+		console.log("send() is calling !")
+		// pass firstName
+		location.href = "second.html?name="  + firstName;
+	}
+</script>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="status">Checking connection.........</h1>
+
+    <script>
+      let stat = document.querySelector("#status");
+
+      function upStat() {
+        if (navigator.onLine) {
+          stat.textContent = "✅ You are online";
+          stat.style.color = "green";
+        } else {
+          stat.textContent = "❌ You are offline";
+          stat.style.color = "red";
+        }
+      }
+      upStat();
+
+      window.addEventListener("online", upStat);
+      window.addEventListener("offline", upStat);
+    </script>
+  </body>
+</html>

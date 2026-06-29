@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball Animation In CSS</title>
+   <style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;      
+    height: 100vh;           
+    margin: 0;
+    
+}
+
+.ball{
+    height: 100px;
+    width: 100px;
+    animation: bounce 1s ease-in-out infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+}
+
+@keyframes bounce{
+    from{
+        transform: translateY(100px);
+    }
+    to{
+        transform: translateY(10px);
+    }
+}
+
+   </style>
+</head>
+<body>
+   <div class="ball">💖</div>
+     
+</body>
+</html>

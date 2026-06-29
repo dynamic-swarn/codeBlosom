@@ -1,0 +1,34 @@
+::Intoduction to Javascript::
+==============================
+JS stands for JavaScript.
+Js is a dynamically type scripting language.
+It is use for to give logicalfunctionality to a webpage.
+It can be used as client cite as well as server cite.
+It is a single threaded programming language (IT CAN DO ONE TASK AT A TIME).
+It is a interpreteted based language(it can execute the program line by line).
+The extention of a js file is -> (.js)
+------------------------------------------------------------------------------------- 
+::TYPES OF JS::
+================
+There are 2types of Js in 2 different ways:
+In First way Internal Js and External Js.
+In Second way client site Js and server site js.
+---------------------------------------------------
+:: INTERNAL JAVASCRIPT ::
+==========================
+If we are writng the Js code inside a HTML document using <script> then it is known as internal  JAVASCRIPT.
+:: EXTERNAL  JAVASCRIPT ::
+==========================
+If we are writng the Js code in separate file with (.js) extention then it is known as External  JAVASCRIPT.
+::CLIENTSITE JS::
+==================    
+ if we are writng  or linking the js code in client site then it is known as Client site javascript.
+ ::SERVER SITE JS::
+ ===================
+ If we are writng the Js code in server then it is known as server site javascript.
+ ::HISTORY::
+ ============
+ Js was developed in 1995.
+ The father of Js is Brendan Eich.
+ Js was developed in Netscape.
+The 1st name was Mocha, then converted into Livescript(Current name).

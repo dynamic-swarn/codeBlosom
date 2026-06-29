@@ -1,0 +1,64 @@
+<style>
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .box {
+        height: 250px;
+        width: 250px;
+        background: pink;
+        border: 1px solid black;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 10px;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+    .box::after {
+        content: "";
+        position: absolute;
+        top: -100%;
+        left: -100%;
+        width: 300%;
+        height: 300%;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 10%, transparent 60%);
+        transition: 0.6s ease-in-out;
+        opacity: 0;
+    }
+
+
+    .box:hover::after {
+        top: -20%;
+        left: -20%;
+        opacity: 1;
+    }
+
+    .mobile {
+        height: 150px;
+        width: 250px;
+        object-fit: cover;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .mobile:hover {
+        scale: 1.1;
+    }
+</style>
+<script>
+    let product = ["Mobile", "TV", "Refrigerater", "Mobile", "TV", "Refrigerater"];
+    let price = ["12,000/-", "17,00/-", "20,000/-", "12,000/-", "17,00/-", "20,000/-"]
+    let img = ["mobile.jpg", "room.jpg", "fridge.jpg", "mobile.jpg", "room.jpg", "fridge.jpg"]
+    document.write("<div class='container'>")
+    for (item in product) {
+        document.write("<div class='box'><img class='mobile' src='img/", img[item], "'><div>", product[item], "</div><div>Rs. ", price[item], "</div></div>");
+
+    }
+    document.write("</div>");
+</script>

@@ -1,0 +1,23 @@
+.cont{
+    margin: 6rem 12rem;
+    height: 20rem;
+    width: 30rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 20px 20px 10px gray;
+    animation: slider 10s linear infinite;
+}
+img{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+@keyframes slider{
+    0%{background-image: url(bengal.jpeg);}
+    25%{background-image: url(china.jpeg);}
+    50%{background-image: url(malayan.webp);}               
+    75%{background-image: url(siberian.jpeg);}
+    100%{background-image: url(bengal.jpeg);}
+}

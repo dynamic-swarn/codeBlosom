@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.envelope {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: #ffcc00;
+    clip-path: polygon(0 100%, 50% 0%, 100% 100%);
+}
+
+.envelope-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.envelope-body h1 {
+    color: #ff5733;
+    margin: 0;
+}
+
+.envelope-body p {
+    color: #333;
+}
+
+.envelope-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 20px;
+    background-color: #ffcc00;
+}

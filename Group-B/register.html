@@ -1,0 +1,36 @@
+<!-- <input type="text" id="name"> <br>
+<input type="text" id ="age"> <br>
+<input type="text" id="branch"> <br>
+<button onclick="submit()">Submit</button>
+<script>
+    let name = document.getElementById("name");
+    let age = document.getElementById("age");
+    let branch = document.getElementById("branch");
+
+    function submit(){
+        let student = {
+            name:name.value,
+            age:age.value,
+            branch:branch.value
+        }
+        console.log(student);
+    }
+</script> -->
+<input type="text" id="name"> <br>
+<input type="text" id ="age"> <br>
+<input type="text" id="branch"> <br>
+<button onclick="submit()">Submit</button>
+<script>
+    let name = document.getElementById("name");
+    let age = document.getElementById("age");
+    let branch = document.getElementById("branch");
+
+    function submit(){
+        let student = {
+            name:name.value,
+            age:age.value,
+            branch:branch.value
+        }
+        document.write(student.name,"<br>",student.age,"<br>",student.branch);
+    }
+</script>

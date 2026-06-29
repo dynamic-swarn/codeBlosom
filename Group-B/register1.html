@@ -1,0 +1,16 @@
+<input type="text"id="roll"><br>
+<input type="text" id="name"><br>
+<input type="text" id="pass"><br>
+<button onclick="storeData()">Submit</button>
+
+<script>
+    let student = {};
+    function storeData(){
+        student.roll = document.getElementById('roll').value;
+        student.name = document.getElementById('name').value;
+        student.pass = document.getElementById('pass').value;
+        console.log(student)
+        let stdStr =JSON.stringify(student)
+        localStorage.setItem("student",stdStr)
+    }
+</script>

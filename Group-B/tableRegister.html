@@ -1,0 +1,33 @@
+<table border="1px" >
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Branch</th>
+    </tr>
+    <tr>
+        <td id="n1"></td>
+        <td id="n2"></td>
+        <td id="n3"></td>
+    </tr>
+</table>
+<input type="text" id="name"> <br>
+<input type="text" id ="age"> <br>
+<input type="text" id="branch"> <br>
+<button onclick="submit()">Submit</button>
+<script>
+    let name = document.getElementById("name");
+    let age = document.getElementById("age");
+    let branch = document.getElementById("branch");
+  function submit(){
+        let student = {
+            name:name.value,
+            age:age.value,
+            branch:branch.value
+        }
+        // document.write(student.name,"<br>",student.age,"<br>",student.branch);
+
+        n1.innerHTML = student.name;
+        n2.innerHTML = student.age;
+        n3.innerHTML = student.branch
+    }
+</script>

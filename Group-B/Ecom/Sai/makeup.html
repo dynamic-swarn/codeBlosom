@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zudio | Zudio-Inspired Makeup Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="makeup.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">ZUDIO<span></span></a>
+                
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="#" class="nav-link">Shop</a>
+                    <a href="#" class="nav-link">Categories</a>
+                    <a href="#" class="nav-link">New Arrivals</a>
+                    <a href="#" class="nav-link">Trending</a>
+                </div>
+                
+                <div class="nav-icons">
+                    <div class="search-container">
+                        <input type="text" class="search-bar" placeholder="Search makeup...">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="#" class="icon-link"><i class="far fa-heart"></i></a>
+                    <a href="#" class="icon-link cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Typewriter -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Everyday Makeup Essentials
+                    <span class="typewriter-text">
+                        <span class="typewriter-line">Affordable. Trendy. Beautiful.</span>
+                        <span class="typewriter-line">Zudio-Inspired Makeup Store</span>
+                        <span class="typewriter-line">Premium Quality, Unbeatable Prices</span>
+                    </span>
+                </h1>
+                <p class="hero-subtext">Discover our collection of premium, fashion-forward makeup at prices that make beauty accessible to everyone.</p>
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn btn-primary">Shop Makeup</a>
+                    <a href="#new-arrivals" class="btn btn-secondary">Explore New Arrivals</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-product">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Makeup Products">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Makeup Categories</h2>
+            <p class="section-subtitle">Explore our carefully curated makeup collection</p>
+            
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-blush"></i>
+                    </div>
+                    <h3>Face</h3>
+                    <p>Foundation, Concealer, Compact, Blush</p>
+                    <a href="#" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Eyes</h3>
+                    <p>Eyeliner, Mascara, Eyeshadow, Brows</p>
+                    <a href="#" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-kiss-wink-heart"></i>
+                    </div>
+                    <h3>Lips</h3>
+                    <p>Lipstick, Lip Gloss, Lip Liner, Balm</p>
+                    <a href="#" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Nails & Accessories</h3>
+                    <p>Nail Polish, Makeup Brushes, Tools</p>
+                    <a href="#" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="products" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Makeup Products</h2>
+                <div class="filter-sort">
+                    <select class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="face">Face</option>
+                        <option value="eyes">Eyes</option>
+                        <option value="lips">Lips</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                    <select class="sort-select">
+                        <option value="popularity">Sort by: Popularity</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals" id="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">New Arrivals <span class="new-badge">New</span></h2>
+            <p class="section-subtitle">Fresh additions to our makeup collection</p>
+            
+            <div class="new-products">
+                <!-- New arrival products will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending" id="trending">
+        <div class="container">
+            <h2 class="section-title">Trending Now <span class="trending-badge"><i class="fas fa-fire"></i> Trending</span></h2>
+            <p class="section-subtitle">Discover what everyone is loving right now</p>
+            
+            <div class="trending-products">
+                <!-- Trending products will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3>Your Shopping Bag</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items">
+                <!-- Cart items will be added here -->
+                <p class="empty-cart-message">Your cart is empty. Add some beautiful makeup!</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price">$0.00</span>
+                </div>
+                <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">ZUDIO<span>Beauty</span></h3>
+                    <p>Your destination for affordable, trendy, and high-quality makeup inspired by Zudio's fashion-forward collections.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Face Makeup</a></li>
+                        <li><a href="#">Eye Makeup</a></li>
+                        <li><a href="#">Lip Makeup</a></li>
+                        <li><a href="#">Nails & Tools</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates on new arrivals and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bloom Beauty. Inspired by Zudio's makeup collection. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="makeup.js"></script>
+</body>
+</html>

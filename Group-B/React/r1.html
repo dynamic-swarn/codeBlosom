@@ -1,0 +1,16 @@
+<div id="main"></div>
+<button onclick="show()">Show Text</button>
+<style>
+    .mo-heading {
+        color: red;
+    }
+</style>
+<script>
+    let main = document.getElementById("main");
+    function show() {
+        let heading = document.createElement("h1");
+        heading.innerHTML = "Today we will Start React";
+        heading.classList.add("mo-heading");
+        main.appendChild(heading);
+    }
+</script>

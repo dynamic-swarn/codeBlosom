@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .input-box input {
+        width: 230px;
+        padding: 17px 13px;
+        border: 1px solid black;
+        outline: none;
+        border-radius: 8px;
+      }
+      .input-box {
+        position: relative;
+      }
+      .input-box label {
+        position: absolute;
+        top: 15px;
+        left: 13px;
+        color: black;
+        transition: 0.3s;
+      }
+      .input-box input:focus + label,
+      .input-box input:valid + label {
+        top: -9px;
+        color: black;
+        font-size: 15px;
+        background: white;
+        padding: 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="input-box">
+      <input type="text" required />
+      <label>Username</label>
+    </div>
+  </body>
+</html>

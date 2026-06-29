@@ -1,0 +1,35 @@
+<h1 id="res"></h1>
+<script>
+    let fruits = [
+        { id: 1, pro_name: 'Mango', price: 120 },
+        { id: 2, pro_name: 'Orange', price: 200 },
+        { id: 3, pro_name: 'Apple', price: 300 }
+    ];
+
+    // Print checkboxes
+    for (fruit of fruits) {
+        document.write(
+            `<div class='item'>
+                <input type='checkbox' onclick='check(${fruit.id})' id='${fruit.id}'>
+                ${fruit.pro_name} - ${fruit.price}
+            </div>`
+        );
+    }
+
+    let selected = [];
+    let res = document.getElementById('res');
+
+    function check(id){
+        let fruit = fruits.find(f => f.id === id); // get the fruit object
+        let item = document.getElementById(id);
+
+        if(item.checked){
+            selected.push(fruit.pro_name);  // store product name
+        } else {
+            selected = selected.filter(name => name !== fruit.pro_name); // remove correctly
+        }
+
+        // Show result
+        res.innerHTML = "Selected Items: " + selected.join(", ");
+    }
+</script>

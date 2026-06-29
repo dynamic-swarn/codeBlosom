@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 15;
+    box-sizing: border-box;
+}
+.input-field{
+    margin: 15px 15px;
+    padding: 10px ;
+    border: 1px solid #ccc;
+
+}

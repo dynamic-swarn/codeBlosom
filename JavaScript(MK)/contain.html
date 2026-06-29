@@ -1,0 +1,16 @@
+<div class="container" id="container">
+
+</div>
+<script>
+    let container = document.getElementById('container');
+
+    let heading1 = document.createElement('h1');
+    console.log(heading1);
+    heading1.classList.add("my-heading");
+    heading1.id = 'my-id-name';
+
+    heading1.innerHTML = 'We are LITians !';
+    console.log(heading1);
+
+    container.appendChild(heading1);
+</script>

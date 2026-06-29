@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: url("https://img.freepik.com/premium-vector/online-data-protection-shield-abstract-with-computer-technology_29971-309.jpg");
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        nav {
+            background: rgb(13, 13, 103);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            background: rgb(88, 88, 166);
+
+        }
+
+        .menu-toggle div {
+            width: 28px;
+            height: 3px;
+            background: white;
+            border-radius: 5px;
+            transition: 0.4s;
+        }
+
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        @media (max-width:768px) {
+            .menu {
+                display: none;
+                flex-direction: column;
+                background: black;
+                width: 100%;
+                top: 65px;
+                left: 0;
+                padding: 15px 0;
+            }
+
+            .menu.newClass {
+                display: flex;
+                animation: slide 0.4s ease;
+            }
+
+            @keyframes slide {
+                from {
+                    opacity: 0;
+                    transform: translateY(-20px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+        }
+
+        .menu-toggle.active .bar1 {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .menu-toggle.active .bar2 {
+            opacity: 0;
+        }
+
+        .menu-toggle.active .bar3 {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="menu-toggle" id="toggleBtn">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+        <div class="menu" id="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Gallery</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+</body>
+<script>
+    let tgBtn = document.getElementById("toggleBtn");
+    let menu = document.getElementById("menu");
+
+    tgBtn.addEventListener("click", () => {
+        menu.classList.toggle("newClass");
+        tgBtn.classList.toggle("active");
+    });
+</script>
+
+</html>

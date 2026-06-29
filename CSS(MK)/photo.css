@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+            padding: 0;
+        }
+
+.head{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+.head h1{
+            font-size: 80px;
+            margin: 30px;
+        }
+.text-container{
+    background-color: #e57373;
+    color: white;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.info-box ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.info-box ol {
+    padding-left: 30px;
+}
+
+img{
+    margin: 30px;
+    height: 200px;
+    width: 300px;
+    border-radius: 15px;
+    justify-content: center;
+            
+}

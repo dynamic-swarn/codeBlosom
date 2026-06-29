@@ -1,0 +1,76 @@
+<!-- <script>
+    for (i = 0; i < 10; i++) {
+        document.write(i, "<br>");
+    }
+    document.write("<hr>");
+
+    let arr = [10, 20, 30, 40];
+    for (item in arr) {
+        document.write(item, "= ");
+        document.write(arr[item], "<br>");
+    }
+    document.write("<hr>");
+    for (item of arr) {
+        document.write(item,"<br>"); 
+    }
+     document.write("<hr>");
+
+</script> -->
+
+
+
+
+
+<!-- <script>
+    let arr = [10, 20, 30, 40];
+    let i = 0;
+    while (true) {
+        document.write("[",i, "]","->",arr[i] + " ","<br>");
+        i++;
+        if (i == arr.length) {  
+            break;
+        }
+    }
+</script> -->
+
+
+
+<!-- <div id="box1"></div>
+<div id="box2"></div>
+<div id="box3"></div>
+<style>
+    #box1,
+    #box2,
+    #box3 {
+        background-color: aqua;
+        height: 200px;
+        width: 200px;
+        margin: 10px;
+    }
+</style>
+<script>
+    let arr = ["red", "green", "blue"];
+    let boxes = document.querySelectorAll("div");
+    boxes.forEach((box, index) => {
+        box.style.backgroundColor = arr[index];
+    });
+
+</script> -->
+
+
+
+
+<!-- <script>
+    setInterval(function(){
+        document.write("hello");
+    },2000);
+</script> -->
+<div id="output"></div>
+<script>
+     setInterval(print,1000);
+     function print(){
+        // document.write("Hello");
+        output.innerHTML = new Date();
+     }
+
+</script>

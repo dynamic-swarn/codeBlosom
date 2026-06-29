@@ -1,0 +1,13 @@
+<div id="main"></div>
+<script>
+    let main = document.getElementById("main");
+    let newHeading = heading();
+    console.log(newHeading);
+    newHeading.innerHTML = "Happy Birthday !";
+    main.appendChild(newHeading);
+    function heading(){
+        let obj = document.createElement("h1");
+        obj.classList.add("heading");
+        return obj;
+    }
+</script>

@@ -1,0 +1,11 @@
+<input type="text" id="fname">
+<button onclick="validate()">Show</button>
+
+<script>
+	let name = document.getElementById('fname');
+	regex = '^[a-z]+$^';
+	function validate(){
+		name = name.value;
+		console.log(regex);
+	}
+</script>

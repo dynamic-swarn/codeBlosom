@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+    var checkIfPalindrome = function(s) {
+    let left = 0;
+    let right = s.length - 1;
+    
+    while (left < right) {
+        if (s[left] != s[right]) {
+            return false;
+        }
+        
+        left++;
+        right--;
+    }
+    
+    return true;
+}
+console.log(checkIfPalindrome ("madam"))
+    </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var findLength = function(nums, k) {
+    // curr is the current sum of the window
+    let left = 0, curr = 0, ans = 0;
+    for (let right = 0; right < nums.length; right++) {
+        curr += nums[right];
+        while (curr > k) {
+            curr -= nums[left];
+            left++;
+        }
+        
+        ans = Math.max(ans, right - left + 1);
+    }
+    
+    return ans;
+}
+console.log(findLength([1, 2, 3, 1, 1, 1, 1], 5))
+    </script>
+</body>
+</html>

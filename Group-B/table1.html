@@ -1,0 +1,21 @@
+<input type="text" id="name">
+<button onclick="store()">Submit</button>
+<div id="main">
+    <table border="1" width="100%" id="table">
+        <tr>
+            <th>Name</th>
+        </tr>
+    </table>
+</div>
+<script>
+    let table = document.getElementById("table");
+    function store() {
+        let msg = document.getElementById('name').value;
+        console.log(msg);
+        let tableRow = document.createElement("tr");
+        let tableCell = document.createElement("td");
+        tableCell.innerHTML = msg;
+        tableRow.appendChild(tableCell);
+        table.appendChild(tableRow);
+    }
+</script>

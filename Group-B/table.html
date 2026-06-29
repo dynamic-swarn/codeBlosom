@@ -1,0 +1,16 @@
+<div id="main"></div>
+<script>
+    let car ={
+        id:1,
+        model:"Alto",
+        manFact:"India",
+        year:2015
+    }
+    let main = document.getElementById("main");
+    main.innerHTML=`
+        <table border='1' width=100%>
+            <tr><th>ID</th> <th>Model</th><th>Manufacture</th><th>Year</th></tr>
+            <tr><td>${car.id}</td><td>${car.model}</td><td>${car.manFact}</td><td>${car.year}</td></tr>
+            </table>
+    `;
+</script>

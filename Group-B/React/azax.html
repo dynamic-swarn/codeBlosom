@@ -1,0 +1,19 @@
+<div id="main"></div>
+<button onclick="show()">Show Data</button>
+<script>
+    let main = document.getElementById("main");
+    function show() {
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET","data.txt",true);
+    xhr.onload = function (){
+        if(xhr.status == 200){
+          main.innerHTML = "Success !"+xhr.responseText;
+        }else if(xhr.status == 404){
+            console.log("Page not Found");
+        }else{
+            console.log("xhr status: ",xhr.status);
+        }
+    };
+    xhr.send();
+}
+</script>

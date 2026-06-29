@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swarnamayee | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2 class="logo"><span>MyPortfolio.</span></h2>
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="content">
+      <h2>Hi, I'm <span>Swarnamayee</span></h2>
+      <h4>Web Designer</h4>
+      <p>
+        I'm a passionate student & aspiring web developer with skills in HTML, CSS, C...
+      </p>
+     
+
+      <div class="btn-group">
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+    <div class="photo-box">
+        <img src="sona.png" alt="Swarnamayee Photo" class="profile-pic" />
+      </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am currently pursuing a degree in IT. I love building websites and learning new technologies. My goal is to become a skilled web developer and work globally.
+    </p>
+  </section>
+
+ 
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <p>HTML, CSS, C++, Communication, Resume Building</p>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <ul>
+      <li>Portfolio Website (HTML & CSS)</li>
+      <li>KFC Website(HTML & CSS )<br><a href="https://dynamic-swarn.github.io/Food-Web/">Click Here To See</a></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: swarnaitm79@gmail.com</p>
+  </section>
+
+</body>
+</html>
+<style>
+
+
+:root{
+  --pri:#f5f5f5;
+  --sec: #333;
+  --th:#7d2ae8;
+  --fr: #f8f8f8;
+  --fv: #e2e2ff;
+  --sx:#555;
+}
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 2em;
+  color: #333;
+}
+
+.logo span {
+  color: #7d2ae8;
+}
+
+.navigation a {
+  font-size: 1em;
+  color: #333;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navigation a:hover {
+  color: #7d2ae8;
+}
+
+.home {
+  padding: 100px 100px 60px;
+  background: linear-gradient(to right, #f8f8f8, #e2e2ff);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+}
+
+.content {
+  max-width: 600px;
+}
+
+.content h2 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.content h2 span {
+  color: #7d2ae8;
+}
+
+.content h4 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.content p {
+  font-size: 1em;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.btn-group a {
+  text-decoration: none;
+  padding: 10px 30px;
+  margin-right: 20px;
+  background: #7d2ae8;
+  color: #fff;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.btn-group a:hover {
+  background: #5a1ccf;
+}
+
+.section {
+  padding: 80px 100px;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+}
+
+.section h2 {
+  font-size: 2em;
+  color: #7d2ae8;
+  margin-bottom: 20px;
+}
+
+.section p, .section ul {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #333;
+}
+
+.section ul {
+  padding-left: 20px;
+}
+
+.section ul li {
+  margin-bottom: 10px;
+}
+img {
+  width: 350px;
+  height: 350px;
+
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+</style>

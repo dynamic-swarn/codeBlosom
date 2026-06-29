@@ -1,0 +1,203 @@
+/* style.css */
+:root {
+    --primary: #0A2540;        /* Dark blue (main brand color) */
+    --primary-light: #E6EEF6;  /* Light blue-grey background */
+    --secondary: #6B7280;      /* Medium grey */
+    --accent: #1E3A5F;         /* Deep navy accent */
+    --light: #F9FAFB;          /* Soft white */
+    --dark: #111827;           /* Near-black navy */
+    --text: #1F2933;           /* Dark grey text */
+    --text-light: #6B7280;     /* Light grey text */
+    --white: #FFFFFF;          /* Pure white */
+    --shadow: rgba(17, 24, 39, 0.12); /* Subtle dark shadow */
+    --transition: all 0.3s ease;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background-color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: var(--white);
+    box-shadow: 0 4px 12px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--dark);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    font-size: 16px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+}
+
+.search-bar {
+    padding: 10px 15px;
+    border: 1px solid var(--primary-light);
+    border-radius: 50px;
+    width: 180px;
+    font-size: 14px;
+    transition: var(--transition);
+    outline: none;
+}
+
+.search-bar:focus {
+    width: 220px;
+    border-color: var(--primary);
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+.icon-link {
+    color: var(--text);
+    font-size: 18px;
+    position: relative;
+    transition: var(--transition);
+}
+
+.icon-link:hover {
+    color: var(--primary);
+}
+
+.cart-icon .cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: var(--primary);
+    color: white;
+    font-size: 11px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--dark);
+    cursor: pointer;
+}
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ---------- Responsive Navbar ---------- */
+@media (max-width: 992px) {
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        display: none;
+        box-shadow: 0 6px 20px var(--shadow);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .search-container {
+        display: none;
+    }
+}
+@media (max-width: 576px) {
+    .icon-link {
+        font-size: 16px;
+    }
+}
